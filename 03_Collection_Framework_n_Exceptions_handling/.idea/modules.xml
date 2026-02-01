@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/03_Collection_Framework_n_Exceptions_handling.iml" filepath="$PROJECT_DIR$/.idea/03_Collection_Framework_n_Exceptions_handling.iml" />
+      <module fileurl="file://$PROJECT_DIR$/exception_handling/exception_handling.iml" filepath="$PROJECT_DIR$/exception_handling/exception_handling.iml" />
+    </modules>
+  </component>
+</project>
