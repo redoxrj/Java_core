@@ -12,6 +12,7 @@ public class _01_oops_basics {
         // Variable type = Human , Stored value = memory reference ,Actual object = created by new Human()
         //Primitive data types store actual values(size fixed), while non-primitive types store references to objects(size not fixed). string is also non-pri.(methods alloweed unlike primite)
         //Primitive data types do not have methods. All functions in Java belong to classes or objects (non-primitive types).
+        // h1 refrence varibale hai Human class type ka ,jo ki only Human Class ka bna hua object ka refercnce/adress hi store kar skta h , is case mein h1 stack memeory meih Human class ka ek bna hua object ka refrence/memory store kar rha h, new Human() se se default consturdt chlta hai object instanttiate the intitiate hotye hai or ek nya object ban jaata hai heap moenry mein(new) but store uska adress hi hota hai h1 mein.
         Human h1 = new Human();
         h1.name="rajnish";
         h1.age=24;
