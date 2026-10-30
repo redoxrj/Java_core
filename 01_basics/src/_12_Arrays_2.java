@@ -9,7 +9,7 @@ public class _12_Arrays_2 {
 //        }
 //        System.out.println(sum);
 
-        //find smallest number in an array
+        //find the smallest number in an array
         int nums[] ={12,34,4,5,6,1,4,55,0,-1};
 
 //        int min=0;

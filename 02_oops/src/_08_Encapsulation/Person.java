@@ -8,7 +8,10 @@ public class Person {
     public void setAge(int age){
         Boolean isChangeAllowed = true; // (based on a condition)
         if(isChangeAllowed) this.age=age; // this is used to access current class property inside it's any method defined in that class
-        // thts' how we can achieve data hiding and data control with the help of capsulation
+        // thts' how we can achieve data hiding and data control with the help of encapsulation
+        //again this keyword used to refer/access/set to the current object's instance variable
+        // no need of this when there is no naming conflict.
+        //this keyword always refers to the object on which the instance method is currently executing.
 
 
     }

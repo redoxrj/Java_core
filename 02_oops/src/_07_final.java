@@ -1,6 +1,6 @@
 public class _07_final {
 
-    // final keyword is a non-access modifier that is used to define entties that cannnot be changes or modified.
+    // final keyword is a non-access modifier that is used to define entties that cannot be changes or modified.
     // 3 types ->
     // 1 .final varaible--> that variable is final now cannot be changed later
     // 2.final method -> that nethod is final now cannot be changed/ovverride even by its subclasses(child classes) once declared

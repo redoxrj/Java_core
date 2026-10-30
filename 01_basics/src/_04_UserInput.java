@@ -12,7 +12,7 @@ public class _04_UserInput {
 
 
         System.out.println("your adddition result is : "+result);
-        sc.close(); // recomndded to close scanner object unused vriabels so no mermory leakeage , that waht java jvm's garabbage collector not able to do this here properly like in other cases
+        sc.close(); // recomndded to close scanner object unused vriabels so no mermory leakeage , that waht java jvm's garabbage collector not able to do this here properly like in other casess
     }
 
 }

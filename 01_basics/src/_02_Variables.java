@@ -1,7 +1,7 @@
 public class _02_Variables {
 
     public static void main(String[] args){
-        // 8 primitive data types in java
+        // 8 primitive data types in java + non-primitve also(String,Arrays etc)
         int marks=45;
         boolean isMale=true;
         long views= 45456565656L;
@@ -25,7 +25,7 @@ public class _02_Variables {
 int largeNum=4545;
 
 byte largeNumByte = (byte)largeNum;
-        System.out.println(largeNumByte); // in proper unexpected result
+        System.out.println("largeNumByte :" + largeNumByte); // in proper unexpected result
 
         int numx = 128;
         byte numxByte = (byte) numx;

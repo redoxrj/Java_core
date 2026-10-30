@@ -4,6 +4,7 @@ public class _06_Generics {
         // it is possible to create classes/interfaces/methods(A Generic Entity)  that work with differnet data types with the help of Generics.
 
 //        Dog d1 = new Dog(1,"Tommy");
+//        Dog d1 = new Dog<>(1,"Tommy"); // now no warnings
         Dog<Integer,String> d1 = new Dog<>(1,"Tommy"); // Diamond operator (<>) // Angular
         System.out.println(d1.getDogName());
 

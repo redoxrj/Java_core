@@ -7,7 +7,7 @@ public class _03_Operators{
         int a =12;
         int b=7;
 
-//        int c = a/b; //1.arithmetiv oprtaors
+//        double c = a/b; //1.arithmetiv oprtaors
         double c = a/(double)b;  // make atleast one double/float (real)
         System.out.println(c);
 
@@ -34,6 +34,7 @@ public class _03_Operators{
         System.out.println(x++);
         System.out.println(x);
         System.out.println(++x);
+        main3(args);
 
 
 
@@ -42,6 +43,10 @@ public class _03_Operators{
     public static void main2(String[] args) {
         System.out.println(22);
 
+    }
+
+    public static void main3(String[] argsx){
+        System.out.println("main3");
     }
 
 }

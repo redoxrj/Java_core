@@ -7,8 +7,8 @@ public class _14_Functions {
 //        System.out.println(names2[0]);
 
         // we can run main method with pre-defined customized input paramters/arguments and that will be String array
-        System.out.println(args[0]);
-        System.out.println(args[1]);
+//        System.out.println(args[0]);
+//        System.out.println(args[1]);
         for(String element : args){
             System.out.println(element);
         }
@@ -27,6 +27,8 @@ public class _14_Functions {
     static  void greet(){ // void coz this func will return nothing
         System.out.println("hellooo!");
     }
+
+
     // public -> access modifier ->here puvlic means this method can be also accessed  by any other  outside class
     // static -> no need/invovlment to create an object to run this func
     // double _> return data type

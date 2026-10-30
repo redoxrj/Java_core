@@ -6,7 +6,7 @@ public class _16_String {
         // arrya of charters works same as Sring
 
         // two ways to create a string :
-        // 1 . string literal  // more optimized coz of string pool // more memoery allocation opmitimzation // if exists the same value of string in string pool in heap momory will point to this same value instead of creating new value in string pool in heap moemry
+        // 1 . string literal  // more optimized coz of string pool // more memoery allocation opmitimzation // if exists the same value(text but case-sensitive) of string in string pool in heap momory will point to this same value instead of creating new value in string pool in heap moemry
 
         String name ="raju";
         System.out.println(name);
@@ -19,8 +19,8 @@ public class _16_String {
         // even by doing this
         name =name  + " kumar";
         System.out.println(name); // that original value will never chnaged/replaced/concated in the heap momery/string pool , later this unused value which is not refernceing to any variable will be dellocated by garbage collector but will not chnage once defined
-        // new vaue raju kumar will be pointed out by this new variable but older orgninal value will not be chnaged ever.
-        // varibles(refernces) eg-name here that is pointing to a value ,eg -raju in heap memory is stored in stack men=moery
+        // new value(raju kumar) will be pointed out by this new variable but older orgninal value(raju) will not be chnaged ever.
+        // varibles(refernces) eg-name here that is pointing to a value ,eg -raju in heap memory is stored in stack memory
 
         String place ="delhi";
         String place2 ="delhi"; // pointing to same delhi value/memory adress in string pool in heap momery

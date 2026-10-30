@@ -38,7 +38,7 @@ public class _14_FunctionalInterface {
 @FunctionalInterface
 interface  FunctionalInterfaceYo{
     void functionalInterfaceYoMethod();
-//    void functionalInterfaceYoMethod2(); // not allowed if this to be a FunctionalInterface
+//    void functionalInterfaceYoMethod2(); // not allowed if this to be a FunctionalInterface // only 1 method allowed for an interface only then it will be eleigle to become a functional interface
 }
 
 interface DoubleAge{

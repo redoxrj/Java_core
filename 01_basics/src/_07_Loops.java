@@ -8,7 +8,7 @@ public class _07_Loops {
 //       }
 
        Scanner sc =  new Scanner(System.in);
-       System.out.println("Eneter a number for it's table/upto sum first n natural numbers");
+       System.out.println("Eneter a number for it's table/upto sum first n natural numbers ");
        int num =  sc.nextInt();
 
 //       for (int i=1;i<=10;i++){

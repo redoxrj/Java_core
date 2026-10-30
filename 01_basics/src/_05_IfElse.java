@@ -13,7 +13,7 @@ public class _05_IfElse {
 
         }
 
-        Boolean isReading=false;
+        boolean isReading=true;
 //        isReading? System.out.println("jerr") :  System.out.println("jerr"); // not valid as in java terneray oopetraor excpets botth sides to retrun a value not void(which in anbove case sout/println() returns viod actuallu tat's why)
         //Use ternary to choose a value, not to execute code
 

@@ -6,7 +6,7 @@ public class _13_2D_Arrays {
         // 4*3 =12 space/size reserved in memory allocatiion
         int marks[][] = new int[4][3]; // [rows][columns]
         //[1st studetnt][mark in 1st subj say hindi]
-        marks [0][0] =  80; // index both starts from 0 either in rows/columns
+        marks [0][0] =  80; //index both starts from 0 either in rows/columns
         marks[0][1]=44;
 
 //        System.out.println(marks[0][0]);

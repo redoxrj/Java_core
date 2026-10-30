@@ -37,7 +37,7 @@ class Car extends Vehicle{ // wo child class jo abstract class ko extend kar rhi
 
 //    @Override //now @Override not valid coz parnt ke pas y methd nhi h
     void acceleratx() {
-        System.out.println("car accelerating now");
+        System.out.println("car accelerating x now");
     }
 
     @Override

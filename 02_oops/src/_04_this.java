@@ -9,7 +9,16 @@ public class _04_this {
 
 class  Complex2{
     int a; double b;
-    public Complex2(int a ,double b){
+
+    @Override
+    public String toString() {
+        return "Complex2{" +
+                "a=" + a +
+                ", b=" + b +
+                '}';
+    }
+
+    public Complex2(int a , double b){
         System.out.println(this);
 //        a=a;  // confusion here so, this is used
 //        b=b;
@@ -23,7 +32,7 @@ class  Complex2{
     }
 
     void hello(){
-        System.out.println("hello jii");
+        System.out.println("hello jii" +a);
     }
 
 }

@@ -11,13 +11,14 @@ public class _06_super {
 class Vehicle{
 
     int wheels; String color;
-    Vehicle() { // default constructor
-        System.out.println("Vehicle constrictor invoked");
+    //A default constructor is the constructor Java automatically provides when you don't write any constructor.
+    Vehicle() { // no-argument constructor
+        System.out.println("Vehicle defualt constrictor invoked");
         this.wheels = 4;
         this.color="red";
 
     }
-    Vehicle(int wheels) { // default constructor
+    Vehicle(int wheels) {
         System.out.println("Vehicle with wheels constrictor invoked");
         this.wheels = wheels;
         this.color="blue";
@@ -37,7 +38,7 @@ class Bike extends Vehicle{
     int wheels;
 
     Bike(){
-        // super is used to invoke constuctor(default else matching signature) of parent class in child's class constructor
+        // super is used to invoke parent's class constuctor(default else matching signature) in child's class constructor
 //        super(); // just super() must be first in constructor body
 //        // sarre top level ke parents ka default constructor else matching signature constructor call hoga automaticlay then current/child class ka constructor call hogs
         super(3);

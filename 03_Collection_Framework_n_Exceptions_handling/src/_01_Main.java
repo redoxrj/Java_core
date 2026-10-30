@@ -1,6 +1,6 @@
 class _01_Main {
     public static void main(String[] args) {
-        // exception--> unsual error that comes abnormaylly during runtime/compile ,that terminates the while program at that point of exception.
+        // exception--> unsual error that comes abnormaylly during runtime/compile ,that terminates the program at that point of exception.
         // 2 types : 1. Runtime exception  2. IOExceptions
 
         // 1.Runtime exception/unchecked exption --> comes during runtime due to programming error(generally by developers' code)
@@ -54,6 +54,7 @@ class _01_Main {
         catch (Exception e){
             System.out.println("Exception handled | generic");
             System.out.println(e.getMessage());
+            System.out.println(e.getClass());
         }
 
         System.out.println("hiiiiiii");

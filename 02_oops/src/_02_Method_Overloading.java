@@ -6,7 +6,8 @@ public class _02_Method_Overloading {
         g1.greet("rajnish");
         g1.greet(5);
         g1.greet("rajnish",5);
-        // this is called method overloading , when we have same name of functions in same class with differs in numbers/data types of arguments
+        //this is called method overloading , when we have same name of functions in same class with differs in numbers/data types of arguments
+        //compile time (polymorphism)
 
     }
 }

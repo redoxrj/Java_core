@@ -32,13 +32,13 @@ public class _08_List {
 
 //        list.addAll(list2); // type should be same,repeating/ overlapping objects/elements allowed ,O(n)
 //        System.out.println(list);
-//        list.removeAll(list2); // remove all those elements who are also present in list2(overlapping elements removal)
+//        list.removeAll(list2); // remove all those elements who are also present in list2(overlapping elements removal technique)
 //        System.out.println(list);
 //        list.retainAll(list2); // remove all those elements who are not present in list2( elements removal except overlapping)
 //        System.out.println(list);
 
         Object[] arr = list.toArray(); //converting to an array of type object from  the list(ArrayList)
-        System.out.println(arr);
+        System.out.println("arr " + arr);
         for(Object e:arr){ //for each elemnt of type Object in arr Array
             Integer temp = (Integer)e; // for calculation
             System.out.println(e);
@@ -54,8 +54,9 @@ public class _08_List {
 
         System.out.println(list.get(1));
 //        System.out.println(list.get(155)); //IndexOutOfBoundsException
-      list.set(1,15);
         System.out.println(list);
+      list.set(1,15); //1st index/place pe 15 set/replace if ,kardo element afc
+        System.out.println("list : "+list);
 //        list.set(10,100); //IndexOutOfBoundsException(present hona vhayei wo index list mein tabhi kaam krega)
 //        System.out.println(list);
         list.add(2,12); // add 12 elemet at index 2, jo actual index pe alreay element hoga wo right mein shift ho jaaygea(hence all elements in that right must have got index+1),O(n)

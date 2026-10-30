@@ -27,7 +27,7 @@ public class _06_SwitchCase {
                 break;
 
             default:
-                System.out.println("invalid input");
+                System.out.println("invalid input!");
         }
     }
 }

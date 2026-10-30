@@ -4,7 +4,7 @@ public class _11_Array {
         // nth index adres =address of 0th index + (size(of data type) + nth index)
         // array is always made of any data type(primitive) but all elements must have same data atype
 //        int age[]; // arrary declartion
-//        age = new int[5]; // memroy allocation ki 5 size(length) yaani yaan 0-4 indexing and each memeory size 4 byes(since int) so total 20 bytes.pre fixed consectivu memory location adress assign kar di jaayegi sabko
+//        age = new int[5]; // memroy allocation ki 5 size(length) yaani yaan 0-4 indexing and each memeory size 4 bytes(since int) so total 20 bytes.pre fixed consectivu memory location adress assign kar di jaayegi sabko
 
         // one-liner
 
@@ -13,7 +13,7 @@ public class _11_Array {
         age[2]=110;
 
         System.out.println(age[2]);
-//        System.out.println(age[5]); //index out of bound error exception
+//        System.out.println(age[5]); //Array index out of bound error exception
 //        System.out.println(age[11]); //index out of bound error exception
 
         // in java, array is always of statice size(lenbth),once delcraed and its memory alocatiom say an array of [5] length it's size can never be increase again

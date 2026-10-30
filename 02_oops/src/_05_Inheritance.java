@@ -32,7 +32,8 @@ class Dog extends Animal{
     void bark(){
         System.out.println("dog is barking");
     }
-    // this is an exmpale of method overriding(coz overrided parent's class same method i.e,with same name and same args)
+
+    // this is an exmpale of method overriding(coz overrided parent's class same method i.e,walk with same name and same args)
     // method overriding is an example of runtime-polymorphism while method overloading is an example of compile-time-polymorphism
     void walk(){
         System.out.println(this);

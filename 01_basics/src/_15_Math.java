@@ -5,9 +5,9 @@ public class _15_Math {
 
         System.out.println(Math.min(4,5));
         System.out.println(Math.floor(56.9));
-//        System.out.println(Math.round(4.7));
-//        System.out.println(Math.round(4.5)); // 5
-//        System.out.println(Math.pow(2,10));
+        System.out.println(Math.round(4.7));
+        System.out.println(Math.round(4.5)); // 5
+        System.out.println(Math.pow(2,10));
         System.out.println(Math.random());  // ->[0,1)
         System.out.println(generateRandomBetweenRange(10,20));
 

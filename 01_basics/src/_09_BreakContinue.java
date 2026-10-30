@@ -5,7 +5,7 @@ public class _09_BreakContinue {
             if(i==2 || i==9) continue; // skip this itertaion // nicehy ka kuch bhi execute mat karo
             if(i>=15) break; // seedhi loop se bahar
 
-            System.out.println("take this gift "+i);
+            System.out.println("take this gift: "+i);
 
         }
     }
